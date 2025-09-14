@@ -1,4 +1,4 @@
-package com.example.reactor_netty_client_h2
+package com.example.reactor
 
 import org.springframework.boot.autoconfigure.SpringBootApplication
 import org.springframework.boot.runApplication
@@ -7,5 +7,5 @@ import org.springframework.boot.runApplication
 class ReactorNettyClientH2Application
 
 fun main(args: Array<String>) {
-	runApplication<ReactorNettyClientH2Application>(*args)
+    runApplication<ReactorNettyClientH2Application>(*args)
 }
